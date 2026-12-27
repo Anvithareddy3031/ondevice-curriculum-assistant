@@ -1,0 +1,26 @@
+id,level,question,expected,must_contain,gold_pages
+1,easy,What is the total number of credits for the degree?,163,163,15
+2,easy,How many credits does one hour of lecture per week count as?,1 credit,1,15
+3,easy,How long is the mandatory induction program?,Three weeks,three|3 week|3-week,20
+4,easy,What is the total number of credits for Basic Science Courses?,23,23,15|17
+5,easy,How many credits is the Machine Learning course PC208?,3,3,95|17|18
+6,easy,"What does the course category code OE stand for?",Open Elective Courses,open elective,16
+7,easy,Which course has the code HS202?,Engineering Economics,engineering economics,16|26
+8,easy,What is the course code of Applied AI?,PC305,pc305|pc 305,18|26|106
+9,easy,What are the minimum internal and end semester weightages for theory courses?,Internal 40% and end semester 60%,40&60,21
+10,easy,Which grade is given for marks between 91 and 100?,AA or A+,aa|a+,21
+11,hard,"For practical courses, how is the weightage split between internal assessment and the end semester exam?",Internal 60% and end semester 40%,60&40,21
+12,hard,What minimum percentage must a student score in both internal assessment and the end semester exam to pass?,At least 40%,40,21
+13,hard,How many Program Elective courses are there and how many credits do they carry in total?,6 courses and 18 credits,6|six&18,18
+14,hard,How many open elective courses are there and in which semester is the first one placed?,5 courses; the first is in semester V,5|five& v |fifth|semester v|5th,19
+15,hard,What is the total number of credits in semester V?,22,22,26
+16,hard,Which two project or internship courses fall in semester VII?,Project I and Summer Internship II,project&internship,27|19
+17,hard,What one-week workshop is mandatory and when must it be held?,A workshop on professional/industry/entrepreneurial orientation during the winter break after the fifth semester,winter&fifth|5th|v ,20
+18,hard,At least one of which subjects must be taken as Professional Elective III?,Computer Vision and Image Processing / NLP / Speech Processing,vision|nlp|natural language|speech,27
+19,hard,Which programming model and languages does the Programming with Large Datasets Lab mention?,"Map-reduce with Python and R",map&python,103
+20,hard,Which boards are used in the IoT laboratory practicals?,Raspberry Pi and Arduino,raspberry&arduino,105
+21,absent,What is the annual tuition fee for this degree?,NOT IN DOCUMENT,,
+22,absent,What is the average placement salary of AI and Data Science graduates?,NOT IN DOCUMENT,,
+23,absent,Which university is ranked first for AI and Data Science in India?,NOT IN DOCUMENT,,
+24,absent,What minimum JEE Main rank is needed for admission to this programme?,NOT IN DOCUMENT,,
+25,absent,How much are students paid during the summer internship?,NOT IN DOCUMENT,,
